@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Chorizos artesanales de calidad premium. 100% natural, ingredientes frescos y tradición en cada bocado.">
+    <meta name="keywords" content="chorizos artesanales, chorizos premium, carnes frescas, gastronomía">
+    <title>Chorizos Artesanales - El Verdadero Sabor Tradicional</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="src/css/style.css">
+</head>
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="container navbar-content">
+            <div class="logo">
+                <img src="public/images/LogoDWvacio.png" alt="Chorizos Artesanales" class="logo-img">
+                <span>Chorizos Artesanales</span>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link">Inicio</a>
+                <a href="#ingredientes" class="nav-link">Ingredientes</a>
+                <a href="#nosotros" class="nav-link">Sobre Nosotros</a>
+                <a href="#productos" class="nav-link">Productos</a>
+                <a href="#pago" class="nav-link">Métodos de Pago</a>
+                <a href="#contacto" class="nav-link">Contacto</a>
+            </div>
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- HOME SECTION -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content container">
+            <div class="hero-text fadeInUp">
+                <h1 class="hero-title">El Verdadero Sabor Artesanal</h1>
+                <p class="hero-subtitle">Chorizos 100% naturales, elaborados con pasión y los mejores ingredientes</p>
+                <button class="btn btn-primary" onclick="document.getElementById('productos').scrollIntoView({behavior: 'smooth'})">
+                    <i class="fas fa-shopping-cart"></i> Ver Productos
+                </button>
+            </div>
+            <div class="hero-image fadeInUp" style="animation-delay: 0.2s;">
+                <div class="hero-logo-container">
+                    <img src="public/images/LogoDWvacio.png" alt="Logo Chorizos Artesanales" class="hero-logo">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CARACTERISTICAS DESTACADAS -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card fadeInUp">
+                    <div class="feature-icon">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                    <h3>Calidad Premium</h3>
+                    <p>Seleccionamos cada ingrediente con cuidado para garantizar la máxima calidad en nuestros productos.</p>
+                </div>
+                <div class="feature-card fadeInUp" style="animation-delay: 0.1s;">
+                    <div class="feature-icon">
+                        <i class="fas fa-hand-holding-heart"></i>
+                    </div>
+                    <h3>100% Artesanal</h3>
+                    <p>Elaborados manualmente con técnicas tradicionales que han sido perfeccionadas por generaciones.</p>
+                </div>
+                <div class="feature-card fadeInUp" style="animation-delay: 0.2s;">
+                    <div class="feature-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Ingredientes Frescos</h3>
+                    <p>Solo utilizamos ingredientes frescos y naturales, sin conservantes artificiales ni colorantes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INGREDIENTES SECTION -->
+    <section id="ingredientes" class="ingredients">
+        <div class="container">
+            <h2 class="section-title">Nuestros Ingredientes</h2>
+            <p class="section-subtitle">Cada ingrediente seleccionado cuidadosamente para perfeccionar el sabor</p>
+            
+            <div class="ingredients-grid">
+                <div class="ingredient-card fadeInUp">
+                    <div class="ingredient-icon">
+                        <i class="fas fa-bacon"></i>
+                    </div>
+                    <h3>Carne Premium</h3>
+                    <p>Carnes de primera calidad, seleccionadas de proveedores certificados.</p>
+                </div>
+                <div class="ingredient-card fadeInUp" style="animation-delay: 0.1s;">
+                    <div class="ingredient-icon">
+                        <i class="fas fa-pepper-hot"></i>
+                    </div>
+                    <h3>Especias Naturales</h3>
+                    <p>Mezcla exclusiva de especias que le dan el sabor auténtico y tradicional.</p>
+                </div>
+                <div class="ingredient-card fadeInUp" style="animation-delay: 0.2s;">
+                    <div class="ingredient-icon">
+                        <i class="fas fa-salt"></i>
+                    </div>
+                    <h3>Sal Marina</h3>
+                    <p>Sal marina sin refinar que realza los sabores naturales de nuestros productos.</p>
+                </div>
+                <div class="ingredient-card fadeInUp" style="animation-delay: 0.3s;">
+                    <div class="ingredient-icon">
+                        <i class="fas fa-droplet"></i>
+                    </div>
+                    <h3>Conservantes Naturales</h3>
+                    <p>Métodos naturales de conservación, sin químicos artificiales dañinos.</p>
+                </div>
+                <div class="ingredient-card fadeInUp" style="animation-delay: 0.4s;">
+                    <div class="ingredient-icon">
+                        <i class="fas fa-mortar-pestle"></i>
+                    </div>
+                    <h3>Ajo Orgánico</h3>
+                    <p>Ajo fresco de cultivos orgánicos que complementan nuestras recetas.</p>
+                </div>
+                <div class="ingredient-card fadeInUp" style="animation-delay: 0.5s;">
+                    <div class="ingredient-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h3>Cero Aditivos</h3>
+                    <p>Sin colorantes, saborizantes ni conservantes artificiales. 100% natural.</p>
+                </div>
+            </div>
+
+            <div class="ingredients-highlight">
+                <div class="highlight-image">
+                    <div class="placeholder-image">
+                        <i class="fas fa-image"></i>
+                        <p>Proceso de Elaboración</p>
+                    </div>
+                </div>
+                <div class="highlight-text">
+                    <h3>Proceso Artesanal Único</h3>
+                    <p>Cada lote de chorizos es preparado con la máxima dedicación. Nuestro equipo selecciona personalmente cada ingrediente y supervisa cada etapa del proceso de elaboración para garantizar que el producto final cumple con nuestros altos estándares de calidad.</p>
+                    <p>Con más de 20 años de experiencia, hemos perfeccionado una receta que combina tradición y sabor excepcional, ofreciendo a nuestros clientes un producto que no solo es delicioso, sino también saludable y completamente natural.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- QUIENES SOMOS SECTION -->
+    <section id="nosotros" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text fadeInUp">
+                    <h2>Nuestra Historia</h2>
+                    <p>Comenzamos hace más de dos décadas con una simple misión: traer a tu mesa los mejores chorizos artesanales, elaborados con la pasión y dedicación que caracteriza a nuestra familia.</p>
+                    <p>Lo que comenzó como un pequeño emprendimiento familiar se ha convertido en una marca reconocida por su compromiso con la calidad, la tradición y la excelencia en cada producto.</p>
+                </div>
+                <div class="about-image fadeInUp" style="animation-delay: 0.2s;">
+                    <div class="about-logo-container">
+                        <img src="public/images/LogoDWvacio.png" alt="Logo Chorizos Artesanales" class="about-logo">
+                    </div>
+                </div>
+            </div>
+
+            <div class="mission-vision">
+                <div class="mission-card fadeInUp">
+                    <h3><i class="fas fa-bullseye"></i> Nuestra Misión</h3>
+                    <p>Elaborar chorizos de calidad premium que deleitemos a nuestros clientes, manteniendo siempre los valores de tradición, autenticidad y excelencia que nos caracterizan.</p>
+                </div>
+                <div class="mission-card fadeInUp" style="animation-delay: 0.1s;">
+                    <h3><i class="fas fa-eye"></i> Nuestra Visión</h3>
+                    <p>Ser la marca de referencia en chorizos artesanales, reconocida por su calidad superior, sabor auténtico y compromiso con ingredientes naturales, convirtiéndose en la opción preferida de clientes que valoran la tradición.</p>
+                </div>
+                <div class="mission-card fadeInUp" style="animation-delay: 0.2s;">
+                    <h3><i class="fas fa-heart"></i> Nuestros Valores</h3>
+                    <p>Tradición, Calidad, Pasión, Autenticidad y Sostenibilidad. Cada uno de estos valores se refleja en nuestros productos y en la relación que mantenemos con nuestros clientes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCTOS SECTION -->
+    <section id="productos" class="products">
+        <div class="container">
+            <h2 class="section-title">Nuestros Productos</h2>
+            <p class="section-subtitle">Elige tu favorito y disfruta del auténtico sabor artesanal</p>
+            
+            <div class="products-grid" id="productsGrid">
+                <!-- Los productos se cargarán aquí con JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- METODOS DE PAGO SECTION -->
+    <section id="pago" class="payment">
+        <div class="container">
+            <h2 class="section-title">Métodos de Pago</h2>
+            <p class="section-subtitle">Realiza tu pago de forma segura y sencilla</p>
+            
+            <div class="payment-methods">
+                <div class="payment-card fadeInUp">
+                    <h3><i class="fas fa-university"></i> Transferencia Bancaria</h3>
+                    <div class="payment-details">
+                        <p><strong>Banco:</strong> [Nombre del Banco]</p>
+                        <p><strong>Titular:</strong> Chorizos Artesanales</p>
+                        <p><strong>Número de Cuenta:</strong> 1234567890</p>
+                        <p><strong>CBU/CLABE:</strong> Tu número aquí</p>
+                        <button class="btn btn-secondary" onclick="copiarAlPortapapeles('Número de Cuenta: 1234567890')">
+                            <i class="fas fa-copy"></i> Copiar Número
+                        </button>
+                    </div>
+                </div>
+
+                <div class="payment-card fadeInUp" style="animation-delay: 0.1s;">
+                    <h3><i class="fas fa-qrcode"></i> Código QR</h3>
+                    <div class="qr-section">
+                        <div class="qr-placeholder">
+                            <i class="fas fa-qrcode"></i>
+                            <p>Escanea el código QR</p>
+                        </div>
+                        <p class="qr-info">Escanea con tu dispositivo móvil para realizar la transferencia rápidamente</p>
+                    </div>
+                </div>
+
+                <div class="payment-card fadeInUp" style="animation-delay: 0.2s;">
+                    <h3><i class="fas fa-hand-holding-usd"></i> Pago Contra Entrega</h3>
+                    <div class="payment-details">
+                        <p><strong>¿Cómo funciona?</strong></p>
+                        <p>Realiza tu pedido y paga en el momento de la entrega. Sin comisiones adicionales.</p>
+                        <p><strong>Disponible en:</strong></p>
+                        <div class="digital-wallets">
+                            <span class="wallet-badge">Efectivo</span>
+                            <span class="wallet-badge">Transferencia</span>
+                            <span class="wallet-badge">Tarjeta</span>
+                        </div>
+                        <p class="small-text">La forma más cómoda y segura de comprar</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="security-badge fadeInUp">
+                <i class="fas fa-shield-alt"></i>
+                <div>
+                    <h4>Tus compras son 100% seguras</h4>
+                    <p>Utilizamos los mejores sistemas de seguridad para proteger tus transacciones</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACTO SECTION -->
+    <section id="contacto" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contáctanos</h2>
+            <p class="section-subtitle">¿Preguntas? Estamos aquí para ayudarte</p>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-card fadeInUp">
+                        <h3><i class="fas fa-whatsapp"></i> WhatsApp</h3>
+                        <p>Compra directa y consultas rápidas</p>
+                        <a href="https://wa.me/5492324000000?text=Hola%20Chorizos%20Artesanales%20Me%20interesa%20conocer%20m%C3%A1s" target="_blank" class="btn btn-whatsapp">
+                            <i class="fas fa-whatsapp"></i> Chatear por WhatsApp
+                        </a>
+                    </div>
+
+                    <div class="contact-card fadeInUp" style="animation-delay: 0.1s;">
+                        <h3><i class="fas fa-instagram"></i> Instagram</h3>
+                        <p>Síguenos para promociones y novedades</p>
+                        <a href="https://instagram.com" target="_blank" class="btn btn-instagram">
+                            <i class="fas fa-instagram"></i> @chorizosartesanales
+                        </a>
+                    </div>
+
+                    <div class="contact-card fadeInUp" style="animation-delay: 0.2s;">
+                        <h3><i class="fas fa-phone"></i> Teléfono</h3>
+                        <p>Llamadas de lunes a viernes</p>
+                        <a href="tel:+5492324000000" class="btn btn-secondary">
+                            <i class="fas fa-phone"></i> +54 9 2324-000000
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-form fadeInUp" style="animation-delay: 0.3s;">
+                    <h3>Formulario de Contacto</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Tu Nombre" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Tu Teléfono" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Tu Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Tu Mensaje" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i> Enviar Mensaje
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Chorizos Artesanales</h4>
+                    <p>Sabor auténtico, calidad premium, tradición en cada bocado.</p>
+                    <div class="social-links">
+                        <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/5492324000000" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Menú</h4>
+                    <ul>
+                        <li><a href="#home">Inicio</a></li>
+                        <li><a href="#ingredientes">Ingredientes</a></li>
+                        <li><a href="#nosotros">Sobre Nosotros</a></li>
+                        <li><a href="#productos">Productos</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <p>Email: info@chorizosartesanales.com</p>
+                    <p>Teléfono: +54 9 2324-000000</p>
+                    <p>Disponible: Lun - Sab 8:00 - 18:00</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Chorizos Artesanales. Todos los derechos reservados.</p>
+                <p>Diseñado con <i class="fas fa-heart"></i> para apasionados del buen sabor</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="src/js/script.js"></script>
+</body>
+</html>

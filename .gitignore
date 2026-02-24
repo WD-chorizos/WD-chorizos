@@ -1,0 +1,49 @@
+# Archivos y carpetas a ignorar en git
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+*.log
+
+# Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.sublime-project
+.sublime-workspace
+
+# Dependencias (si añades npm en el futuro)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Temporales
+*.tmp
+.temp/
+cache/
+
+# Archivos de sistema
+.env
+.env.local
+.env.*.local
+
+# Build outputs (si agregas build tools)
+dist/
+build/
+.next/
+
+# Archivos de backup
+*.backup
+*.bak
+*.old
+
+# Información sensible (no subir credenciales)
+config.local.js
+secrets.json
+
+# Comentar la línea inferior si quieres versionear las imágenes
+# public/images/*.jpg
+# public/images/*.png
+# public/images/*.webp
