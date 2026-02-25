@@ -10,7 +10,6 @@
     <link rel="stylesheet" href="src/css/style.css">
 </head>
 <body>
-    <!-- NAVBAR -->
     <nav class="navbar">
         <div class="container navbar-content">
             <div class="logo">
@@ -33,28 +32,20 @@
         </div>
     </nav>
 
-    <!-- HOME SECTION -->
     <section id="home" class="hero">
         <div class="hero-background">
             <div class="hero-overlay"></div>
         </div>
-        <div class="hero-content container">
-            <div class="hero-text fadeInUp">
-                <h1 class="hero-title">El Verdadero Sabor Artesanal</h1>
-                <p class="hero-subtitle">Chorizos 100% naturales, elaborados con pasión y los mejores ingredientes</p>
-                <button class="btn btn-primary" onclick="document.getElementById('productos').scrollIntoView({behavior: 'smooth'})">
-                    <i class="fas fa-shopping-cart"></i> Ver Productos
-                </button>
-            </div>
-            <div class="hero-image fadeInUp" style="animation-delay: 0.2s;">
-                <div class="hero-logo-container">
-                    <img src="public/images/LogoDWvacio.png" alt="Logo Chorizos Artesanales" class="hero-logo">
+        <div class="hero-content">
+            <div class="carousel-container">
+                <div id="carouselTrack" class="carousel-track">
+                </div>
+                <div class="carousel-controls" id="carouselControls">
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- CARACTERISTICAS DESTACADAS -->
     <section class="features">
         <div class="container">
             <div class="features-grid">
@@ -83,7 +74,6 @@
         </div>
     </section>
 
-    <!-- INGREDIENTES SECTION -->
     <section id="ingredientes" class="ingredients">
         <div class="container">
             <h2 class="section-title">Nuestros Ingredientes</h2>
@@ -147,7 +137,6 @@
         </div>
     </section>
 
-    <!-- QUIENES SOMOS SECTION -->
     <section id="nosotros" class="about">
         <div class="container">
             <div class="about-content">
@@ -180,19 +169,16 @@
         </div>
     </section>
 
-    <!-- PRODUCTOS SECTION -->
     <section id="productos" class="products">
         <div class="container">
             <h2 class="section-title">Nuestros Productos</h2>
             <p class="section-subtitle">Elige tu favorito y disfruta del auténtico sabor artesanal</p>
             
             <div class="products-grid" id="productsGrid">
-                <!-- Los productos se cargarán aquí con JavaScript -->
             </div>
         </div>
     </section>
 
-    <!-- METODOS DE PAGO SECTION -->
     <section id="pago" class="payment">
         <div class="container">
             <h2 class="section-title">Métodos de Pago</h2>
@@ -202,11 +188,11 @@
                 <div class="payment-card fadeInUp">
                     <h3><i class="fas fa-university"></i> Transferencia Bancaria</h3>
                     <div class="payment-details">
-                        <p><strong>Banco:</strong> [Nombre del Banco]</p>
-                        <p><strong>Titular:</strong> Chorizos Artesanales</p>
-                        <p><strong>Número de Cuenta:</strong> 1234567890</p>
-                        <p><strong>CBU/CLABE:</strong> Tu número aquí</p>
-                        <button class="btn btn-secondary" onclick="copiarAlPortapapeles('Número de Cuenta: 1234567890')">
+                        <p><strong>Banco:</strong> Bancolombia</p>
+                        <p><strong>Titular:</strong> David Santiago Viloria</p>
+                        <p><strong>Número de Cuenta:</strong> 245-702809-33</p>
+                        <p><strong>Llave BreB:</strong> 1025643962</p>
+                        <button class="btn btn-secondary" onclick="copiarAlPortapapeles('Número de Cuenta: 24570280933')">
                             <i class="fas fa-copy"></i> Copiar Número
                         </button>
                     </div>
@@ -249,7 +235,6 @@
         </div>
     </section>
 
-    <!-- CONTACTO SECTION -->
     <section id="contacto" class="contact">
         <div class="container">
             <h2 class="section-title">Contáctanos</h2>
@@ -306,7 +291,6 @@
         </div>
     </section>
 
-    <!-- FOOTER -->
     <footer class="footer">
         <div class="container">
             <div class="footer-content">

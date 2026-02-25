@@ -1,4 +1,115 @@
 /* ===================================
+   CARRUSEL DE ANUNCIOS
+   =================================== */
+
+const carouselSlides = [
+    {
+        title: "El Verdadero Sabor Artesanal",
+        subtitle: "Chorizos 100% naturales, elaborados con pasión y los mejores ingredientes",
+        image: "public/images/LogoDWvacio.png"
+    },
+    {
+        title: "Hecho con Pasión",
+        subtitle: "Cada chorizo es elaborado con técnicas tradicionales y los mejores ingredientes frescos",
+        image: "public/images/LogoDWvacio.png"
+    },
+    {
+        title: "Calidad Premium Garantizada",
+        subtitle: "Seleccionamos cuidadosamente cada ingrediente para ofrecerte lo mejor",
+        image: "public/images/LogoDWvacio.png"
+    },
+    {
+        title: "Tradición en Cada Bocado",
+        subtitle: "Recetas ancestrales que han sido perfeccionadas por generaciones",
+        image: "public/images/LogoDWvacio.png"
+    }
+];
+
+let currentSlide = 0;
+
+function renderCarousel() {
+    const carouselTrack = document.getElementById('carouselTrack');
+    const carouselControls = document.getElementById('carouselControls');
+    
+    // Limpiar slides anteriores
+    carouselTrack.innerHTML = '';
+    carouselControls.innerHTML = '';
+    
+    // Crear slides
+    carouselSlides.forEach((slide, index) => {
+        const slideElement = document.createElement('div');
+        slideElement.className = `carousel-slide ${index === 0 ? 'active' : ''}`;
+        slideElement.innerHTML = `
+            <div class="carousel-slide-content">
+                <h1 class="hero-title">${slide.title}</h1>
+                <p class="hero-subtitle">${slide.subtitle}</p>
+                <button class="btn btn-primary" onclick="document.getElementById('productos').scrollIntoView({behavior: 'smooth'})">
+                    <i class="fas fa-shopping-cart"></i> Ver Productos
+                </button>
+            </div>
+            <div class="carousel-slide-image">
+                <div class="hero-logo-container">
+                    <img src="${slide.image}" alt="Logo Chorizos Artesanales" class="hero-logo">
+                </div>
+            </div>
+        `;
+        carouselTrack.appendChild(slideElement);
+    });
+    
+    // Crear controles (puntos)
+    carouselSlides.forEach((_, index) => {
+        const dot = document.createElement('div');
+        dot.className = `carousel-dot ${index === 0 ? 'active' : ''}`;
+        dot.addEventListener('click', () => goToSlide(index));
+        carouselControls.appendChild(dot);
+    });
+    
+    // Iniciar rotación automática
+    startAutoRotate();
+}
+
+function goToSlide(index) {
+    const slides = document.querySelectorAll('.carousel-slide');
+    const dots = document.querySelectorAll('.carousel-dot');
+    
+    slides.forEach(slide => slide.classList.remove('active'));
+    dots.forEach(dot => dot.classList.remove('active'));
+    
+    slides[index].classList.add('active');
+    dots[index].classList.add('active');
+    
+    currentSlide = index;
+}
+
+function nextSlide() {
+    currentSlide = (currentSlide + 1) % carouselSlides.length;
+    goToSlide(currentSlide);
+}
+
+let autoRotateInterval;
+
+function startAutoRotate() {
+    // Cambiar slide cada 5 segundos
+    autoRotateInterval = setInterval(nextSlide, 5000);
+}
+
+function stopAutoRotate() {
+    clearInterval(autoRotateInterval);
+}
+
+// Pausar rotación al pasar el mouse sobre el carrusel
+document.addEventListener('DOMContentLoaded', () => {
+    // Renderizar carrusel
+    renderCarousel();
+    
+    const carouselContainer = document.querySelector('.carousel-container');
+    if (carouselContainer) {
+        carouselContainer.addEventListener('mouseenter', stopAutoRotate);
+        carouselContainer.addEventListener('mouseleave', startAutoRotate);
+    }
+});
+
+/* ===================================
    PRODUCTOS - DATA Y RENDERIZADO
    =================================== */
 
@@ -270,6 +381,7 @@ function inicializarContador() {
    =================================== */
 
 document.addEventListener('DOMContentLoaded', () => {
+    renderCarousel();
     renderProducts();
     inicializarContador();
     

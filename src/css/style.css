@@ -7,7 +7,7 @@
     --secondary-color: #8C2B34;
     --accent-color: #A67437;
     --dark-color: #262626;
-    --light-color: #D9B282;
+    --light-color: #F5F5F5;
     --text-color: #333;
     --border-radius: 8px;
     --transition: all 0.3s ease;
@@ -42,12 +42,12 @@ body {
    =================================== */
 
 .navbar {
-    background: linear-gradient(135deg, var(--dark-color) 0%, #2a2a2a 100%);
+    background: linear-gradient(135deg, #f8f9fa 0%, #e8e9ea 100%);
     padding: 1rem 0;
     position: sticky;
     top: 0;
     z-index: 1000;
-    box-shadow: var(--box-shadow);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
 }
 
 .navbar-content {
@@ -60,7 +60,7 @@ body {
     display: flex;
     align-items: center;
     gap: 10px;
-    color: var(--secondary-color);
+    color: var(--primary-color);
     font-size: 1.5rem;
     font-weight: bold;
     text-decoration: none;
@@ -79,7 +79,7 @@ body {
 }
 
 .nav-link {
-    color: #fff;
+    color: #333;
     text-decoration: none;
     font-weight: 500;
     transition: var(--transition);
@@ -93,7 +93,7 @@ body {
     left: 0;
     width: 0;
     height: 2px;
-    background: var(--secondary-color);
+    background: var(--primary-color);
     transition: var(--transition);
 }
 
@@ -113,7 +113,7 @@ body {
 .hamburger span {
     width: 25px;
     height: 3px;
-    background: var(--secondary-color);
+    background: #333;
     transition: var(--transition);
 }
 
@@ -150,10 +150,11 @@ body {
 }
 
 .hero-content {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 3rem;
+    display: flex;
     align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
     z-index: 1;
     position: relative;
 }
@@ -223,7 +224,7 @@ body {
 
 .btn-secondary {
     background: transparent;
-    color: white;
+    color: rgb(63, 63, 63);
     border: 2px solid white;
 }
 
@@ -346,7 +347,7 @@ body {
 
 .features {
     padding: 4rem 0;
-    background: var(--light-color);
+    background: linear-gradient(135deg, #f5f5f5 0%, #ffffff 100%);
 }
 
 .features-grid {
@@ -1021,7 +1022,7 @@ body {
         top: 70px;
         left: 0;
         right: 0;
-        background: var(--dark-color);
+        background: linear-gradient(135deg, #f0f0f0 0%, #e0e0e0 100%);
         flex-direction: column;
         gap: 0;
         max-height: 0;
@@ -1038,11 +1039,13 @@ body {
         padding: 1rem 2rem;
         display: block;
         width: 100%;
+        color: #333;
     }
 
-    .hero-content {
+    .carousel-slide {
         grid-template-columns: 1fr;
         gap: 2rem;
+        padding: 2rem 1rem;
     }
 
     .hero-title {
@@ -1254,4 +1257,88 @@ body {
         opacity: 1;
         transform: scale(1);
     }
+}
+
+/* ===================================
+   CARRUSEL DE ANUNCIOS
+   =================================== */
+
+.carousel-container {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    padding: 0 2rem;
+}
+
+.carousel-track {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.carousel-slide {
+    min-width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+    padding: 2rem 0;
+    opacity: 0;
+    transition: opacity 0.8s ease-in-out;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+}
+
+.carousel-slide.active {
+    opacity: 1;
+    position: relative;
+}
+
+.carousel-slide-content {
+    flex: 1;
+    color: white;
+    z-index: 1;
+}
+
+.carousel-slide-image {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1;
+}
+
+.carousel-controls {
+    position: absolute;
+    bottom: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 0.5rem;
+    z-index: 10;
+}
+
+.carousel-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.5);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.carousel-dot:hover {
+    background: rgba(255, 255, 255, 0.8);
+}
+
+.carousel-dot.active {
+    background: white;
+    width: 30px;
+    border-radius: 6px;
 }
