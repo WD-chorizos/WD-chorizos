@@ -197,6 +197,22 @@ body {
     background: var(--secondary-color);
     color: white;
     box-shadow: 0 6px 20px rgba(255, 111, 0, 0.4);
+    animation: float 2.5s ease-in-out infinite;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-primary::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    transition: width 0.6s, height 0.6s;
 }
 
 .btn-primary:hover {
@@ -346,6 +362,7 @@ body {
     text-align: center;
     box-shadow: var(--box-shadow);
     transition: var(--transition);
+    animation: scaleUp 0.6s ease-out forwards;
 }
 
 .feature-card:hover {
@@ -357,6 +374,7 @@ body {
     font-size: 3rem;
     color: var(--secondary-color);
     margin-bottom: 1rem;
+    animation: float 3s ease-in-out infinite;
 }
 
 .feature-card h3 {
@@ -380,6 +398,7 @@ body {
     text-align: center;
     margin-bottom: 0.5rem;
     font-weight: bold;
+    animation: slideDown 0.7s ease-out backwards;
 }
 
 .section-subtitle {
@@ -387,6 +406,8 @@ body {
     color: #666;
     text-align: center;
     margin-bottom: 3rem;
+    animation: fadeInUp 0.8s ease-out backwards;
+    animation-delay: 0.2s;
 }
 
 /* ===================================
@@ -412,6 +433,7 @@ body {
     text-align: center;
     border: 2px solid transparent;
     transition: var(--transition);
+    animation: slideUp 0.6s ease-out forwards;
 }
 
 .ingredient-card:hover {
@@ -425,6 +447,8 @@ body {
     font-size: 2.5rem;
     color: var(--secondary-color);
     margin-bottom: 1rem;
+    animation: bounce 2.5s ease-in-out infinite;
+    transition: var(--transition);
 }
 
 .ingredient-card h3 {
@@ -450,6 +474,20 @@ body {
 
 .highlight-image {
     aspect-ratio: 4/3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    background: linear-gradient(135deg, rgba(188, 54, 54, 0.05) 0%, rgba(166, 116, 55, 0.05) 100%);
+    border-radius: var(--border-radius);
+}
+
+.highlight-logo {
+    max-width: 100%;
+    height: auto;
+    max-height: 300px;
+    object-fit: contain;
+    filter: drop-shadow(0 8px 20px rgba(0, 0, 0, 0.15));
 }
 
 .highlight-text h3 {
@@ -511,6 +549,24 @@ body {
     box-shadow: var(--box-shadow);
     border-left: 4px solid var(--secondary-color);
     transition: var(--transition);
+    animation: rotateIn 0.7s ease-out forwards;
+    position: relative;
+    overflow: hidden;
+}
+
+.mission-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+    transition: left 0.5s ease;
+}
+
+.mission-card:hover::before {
+    left: 100%;
 }
 
 .mission-card:hover {
@@ -547,28 +603,30 @@ body {
 .products-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-    gap: 2rem;
+    gap: 2.5rem;
 }
 
 .product-card {
     background: white;
-    border-radius: var(--border-radius);
+    border-radius: 0;
     overflow: hidden;
-    box-shadow: var(--box-shadow);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
     transition: var(--transition);
     display: flex;
     flex-direction: column;
+    border: none;
+    position: relative;
+    animation: fadeInUp 0.6s ease-out forwards;
 }
 
 .product-card:hover {
-    transform: translateY(-10px);
-    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
 }
 
 .product-image {
     position: relative;
     aspect-ratio: 1;
-    background: linear-gradient(135deg, #FFE5B4 0%, #FFD700 100%);
+    background: #f5f5f5;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -578,24 +636,17 @@ body {
 .product-image .placeholder-image {
     border: none;
     background: transparent;
-    color: rgba(139, 69, 19, 0.5);
+    color: rgba(0, 0, 0, 0.3);
+    text-align: center;
 }
 
 .product-image i {
     font-size: 3rem;
-    color: rgba(139, 69, 19, 0.3);
+    color: rgba(0, 0, 0, 0.2);
 }
 
 .product-badge {
-    position: absolute;
-    top: 10px;
-    right: 10px;
-    background: var(--primary-color);
-    color: white;
-    padding: 0.5rem 1rem;
-    border-radius: 20px;
-    font-size: 0.8rem;
-    font-weight: bold;
+    display: none;
 }
 
 .product-content {
@@ -603,34 +654,44 @@ body {
     flex-grow: 1;
     display: flex;
     flex-direction: column;
+    background: white;
+    text-align: center;
 }
 
 .product-name {
-    font-size: 1.3rem;
-    color: var(--primary-color);
-    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+    color: var(--dark-color);
+    margin-bottom: 1rem;
     font-weight: bold;
+    line-height: 1.3;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
 }
 
 .product-description {
-    color: #666;
-    font-size: 0.9rem;
-    margin-bottom: 1rem;
-    flex-grow: 1;
-    line-height: 1.5;
+    display: none;
 }
 
 .product-price {
     font-size: 1.8rem;
-    color: var(--secondary-color);
+    color: var(--primary-color);
     font-weight: bold;
-    margin-bottom: 1rem;
+    margin-bottom: 1.5rem;
+    display: block;
+}
+
+.product-price::before {
+    content: '$';
+    font-size: 1.2rem;
+    margin-right: 0.2rem;
 }
 
 .product-card .btn {
     width: 100%;
     justify-content: center;
     margin-top: auto;
+    padding: 0.8rem 1.5rem;
+    font-size: 0.95rem;
 }
 
 /* ===================================
@@ -831,6 +892,27 @@ body {
     border-radius: var(--border-radius);
     font-family: inherit;
     transition: var(--transition);
+    animation: slideUp 0.6s ease-out backwards;
+}
+
+.form-group:nth-child(1) input,
+.form-group:nth-child(1) textarea {
+    animation-delay: 0.1s;
+}
+
+.form-group:nth-child(2) input,
+.form-group:nth-child(2) textarea {
+    animation-delay: 0.2s;
+}
+
+.form-group:nth-child(3) input,
+.form-group:nth-child(3) textarea {
+    animation-delay: 0.3s;
+}
+
+.form-group:nth-child(4) input,
+.form-group:nth-child(4) textarea {
+    animation-delay: 0.4s;
 }
 
 .contact-form input:focus,
@@ -838,6 +920,7 @@ body {
     outline: none;
     border-color: var(--secondary-color);
     box-shadow: 0 0 0 3px rgba(255, 111, 0, 0.1);
+    animation: glow 1s ease-in-out infinite;
 }
 
 /* ===================================
@@ -1075,5 +1158,100 @@ body {
     }
     50% {
         opacity: 0.7;
+    }
+}
+
+/* Nuevas animaciones suaves */
+@keyframes scaleUp {
+    from {
+        opacity: 0;
+        transform: scale(0.85);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes rotateIn {
+    from {
+        opacity: 0;
+        transform: rotate(-5deg) scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: rotate(0) scale(1);
+    }
+}
+
+@keyframes shimmer {
+    0% {
+        background-position: -1000px 0;
+    }
+    100% {
+        background-position: 1000px 0;
+    }
+}
+
+@keyframes glow {
+    0%, 100% {
+        box-shadow: 0 0 5px rgba(191, 54, 54, 0.3);
+    }
+    50% {
+        box-shadow: 0 0 20px rgba(191, 54, 54, 0.6);
+    }
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+@keyframes popIn {
+    0% {
+        opacity: 0;
+        transform: scale(0.5);
+    }
+    50% {
+        opacity: 1;
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1);
     }
 }

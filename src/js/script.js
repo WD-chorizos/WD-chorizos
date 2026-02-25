@@ -58,7 +58,6 @@ function renderProducts() {
         
         productCard.innerHTML = `
             <div class="product-image">
-                <span class="product-badge">${producto.badge}</span>
                 <div class="placeholder-image">
                     <i class="fas fa-drumstick-bite"></i>
                     <p>Imagen</p>
@@ -66,7 +65,6 @@ function renderProducts() {
             </div>
             <div class="product-content">
                 <h3 class="product-name">${producto.nombre}</h3>
-                <p class="product-description">${producto.descripcion}</p>
                 <div class="product-price">${producto.precio}</div>
                 <a href="https://wa.me/5492324000000?text=Hola%20Chorizos%20Artesanales%20Me%20interesa%20comprar%20${encodeURIComponent(producto.nombre)}" 
                    target="_blank" 
